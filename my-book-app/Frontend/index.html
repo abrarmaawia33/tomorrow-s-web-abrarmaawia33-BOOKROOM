@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BookSearch</title> 
+   
+    <link rel="stylesheet" href="styles.css">  
+</head>
+<body>
+
+  <!-- HEADER -->
+<header>
+<!-- LEFT: LOGO -->
+  <div class="logo">
+    <a href="index.html">
+      <img src="images/logoo.png" alt="BookRoom Logo">
+    </a>
+  </div>
+
+  <!-- CENTER: NAV LINKS -->
+  <nav class="nav-center">
+    <button onclick="location.href='index.html'">Home</button>
+    <button onclick="location.href='search.html'">Search</button>
+    <button onclick="location.href='library.html'">My Library</button>
+  </nav>
+
+  <!-- RIGHT: SIGN UP PAGE AND THEME TOGGLE -->
+  <div class="nav-right">
+    <button class="icon-btn" onclick="location.href='auth.html'">
+      <img src="images/user.png" alt="Sign Up">
+    </button>
+
+    <button id="themeToggle" onclick="toggleTheme()">🌙</button>
+  </div>
+</header>
+
+<!-- MAIN PAGE -->
+<section class="hero hero-centered" >
+
+  <!-- TITLE -->
+  <h1 class="hero-title split-title">
+    <span>BOOK</span>
+    <span class="book-holder">
+      <div class="book">
+        <span class="page turn"></span>
+        <span class="page turn"></span>
+        <span class="page turn"></span>
+        <span class="page turn"></span>
+        <span class="page turn"></span>
+        <span class="page turn"></span>
+        <span class="cover"></span>
+        <span class="page"></span>
+        <span class="cover turn"></span>
+      </div>
+    </span>
+    <span>ROOM</span>
+  </h1>
+
+  <p class="hero-tagline">
+    Find the Book you're looking for, easier to read.
+  </p>
+<!-- BUTTON -->
+  <a href="search.html" class="hero-btn">
+    Start Exploring
+  </a>
+
+</section>
+
+
+<!-- BOOK TYPES -->
+ <section class="book-types">
+  <h2 class="book-types-title">BOOK TYPES</h2>
+
+  <div class="types-row">
+    <div class="type-card">
+      <div class="type-icon">
+        <img src="images/Fantasy.png" alt="Fantasy">
+      </div>
+      <p>Fantasy</p>
+    </div>
+
+    <div class="type-card">
+      <div class="type-icon">
+        <img src="images/Horror.png" alt="Sci-Fi">
+      </div>
+      <p>horror</p>
+    </div>
+
+    <div class="type-card">
+      <div class="type-icon">
+        <img src="images/Romance.png" alt="Romance">
+      </div>
+      <p>Romance</p>
+    </div>
+
+    <div class="type-card">
+      <div class="type-icon">
+        <img src="images/History.png" alt="History">
+      </div>
+      <p>History</p>
+    </div>
+
+    <div class="type-card">
+      <div class="type-icon">
+        <img src="images/Adventure.png" alt="Adventure">
+      </div>
+      <p>Adventure</p>
+    </div>
+
+    <div class="type-card">
+      <div class="type-icon">
+        <img src="images/Comedy.png" alt="Drama">
+      </div>
+      <p>Comedy</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ABOUT BOOK ROOM  -->
+<section  class="about" >
+  <div class="about-content">
+    <div class="about-text">
+      <h2>About BookRoom</h2>
+      <p> <!--ABOUT THE WEB APP-->
+        BookRoom is your personal gateway to the world of books. 
+        Whether you’re searching for the latest bestsellers, exploring timeless classics,
+         or discovering hidden gems, BookRoom makes it simple and enjoyable. 
+         With real-time previews, smart search filters, 
+         and the ability to save your favorite books to a personal library, 
+         you’ll never lose track of the stories that inspire you.
+      </p>
+    </div>
+    <!-- LOGO IMAGE -->
+    <div class="about-image">
+      <div class="circle-bg"></div>
+      <img src="images/logoo.png" alt="Books illustration">
+    </div>
+  </div>
+</section>
+
+
+<!-- APP FEATURES -->
+<section class="app-features">
+  <h2 class="app-features-title">APP FEATURES</h2>
+
+  <div class="features-grid-3">
+
+    <!-- FEATURE ONE -->
+    <div class="feature-box">
+      <h3>Search Books</h3>
+      <p>
+        Quickly find books using smart search powered by the Google Books API.
+      </p>
+    </div>
+
+    <!-- FEATURE TWO -->
+    <div class="feature-box">
+      <h3>Save to Library</h3>
+      <p>
+        Keep track of your favorite reads in your personal library with one click.
+      </p>
+    </div>
+
+    <!-- FEATURE THREE -->
+    <div class="feature-box">
+      <h3>Preview Books</h3>
+      <p>
+        Read book previews before saving, so you always know what you’ll enjoy.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- BOOK JOURNEY -->
+<section class="cta" >
+  <div class="cta-overlay"></div>
+
+  <div class="cta-content">
+    <h2>Start Your Book Journey Today</h2>
+    <p>
+      Search millions of books, preview pages instantly, and build your own
+      personal library — all in one place.
+    </p>
+    <!-- BUTTON TAKES YOU TO SEARCH PAGE -->
+    <a href="search.html" class="cta-btn">Explore Books Now</a>
+  </div>
+</section>
+
+
+<!-- BOOK QUOTE -->
+<section class="quote-section">
+  <div class="quote-container">
+
+    <!-- IMAGE -->
+    <div class="quote-image">
+      <div class="image-bg"></div>
+      <img src="images/reader.webp" alt="Reader with books">
+    </div>
+
+    <!-- TEXT -->
+    <div class="quote-content">
+      <span class="quote-label">QUOTE</span>
+
+      <!-- title -->
+      <h2 class="quote-title">
+        The more that you read,<br>
+        the more things you will know
+      </h2>
+
+      <!-- quote text -->
+      <p class="quote-text">
+        "Sometimes, you read a book and it fills you with this weird
+        evangelical zeal, and you become convinced that the shattered
+        world will never be put back together unless and until all living
+        humans read the book."
+      </p>
+
+      <!-- NAME AND THE SIGNATURE -->
+      <div class="quote-author">
+        <span>John Green</span>
+        <img src="images/signature.svg" alt="signature">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- EXPLORE OUR BOOKS -->
+<section class="featured-books">
+  <h2 class="featured-title">Explore Our Books</h2><!--TITLE-->
+
+  <!-- ALL THE BOOKS -->
+  <div class="books-wrapper">
+    <div class="books-track">
+
+      <div class="book-3d">
+        <div class="book-cover">
+          <img src="images/book1.jpg" alt="Book cover">
+        </div>
+        <div class="book-info">
+          <h3>The Silent Library</h3>
+          <div class="rating">★★★★★</div>
+        </div>
+      </div>
+
+      <div class="book-3d">
+        <div class="book-cover">
+          <img src="images/book2.jpg" alt="Book cover">
+        </div>
+        <div class="book-info">
+          <h3>Atomic Habits</h3>
+          <div class="rating">★★★★☆</div>
+        </div>
+      </div>
+
+      <div class="book-3d">
+        <div class="book-cover">
+          <img src="images/book5.jpg" alt="Book cover">
+        </div>
+        <div class="book-info">
+          <h3>1984</h3>
+          <div class="rating">★★★★★</div>
+        </div>
+      </div>
+
+      <div class="book-3d">
+        <div class="book-cover">
+          <img src="images/book4.jpg" alt="Book cover">
+        </div>
+        <div class="book-info">
+          <h3>It Ends With Us</h3>
+          <div class="rating">★★★★☆</div>
+        </div>
+      </div>
+
+      <div class="book-3d">
+        <div class="book-cover">
+          <img src="images/book3.jpg" alt="Book cover">
+        </div>
+        <div class="book-info">
+          <h3>The Psychology of Money</h3>
+          <div class="rating">★★★★☆</div>
+        </div>
+      </div>
+
+      <div class="book-3d">
+        <div class="book-cover">
+          <img src="images/book6.jpg" alt="Book cover">
+        </div>
+        <div class="book-info">
+          <h3>Little Women</h3>
+          <div class="rating">★★★★★</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS SECTION -->
+<section class="reviews-section">
+  <h2 class="reviews-title">Reviews by Readers</h2><!--TITLE-->
+  <div class="reviews-container">
+    <div class="reviews-track" id="reviewsTrack">
+
+      <!-- ADDED 5 REVIEWS -->
+      <div class="review-card">
+        <img src="images/review.png" alt="Book cover" class="review-image" />
+        <h3>The Silent Library</h3>
+        <div class="reviewer">By Emily Johnson</div>
+        <div class="rating">★★★★★</div>
+        <p class="review-text">"This book kept me up all night! The twists were unexpected, and the characters felt so real. A must-read for mystery lovers."</p>
+      </div>
+
+      <div class="review-card">
+        <img src="images/review.png" alt="Book cover" class="review-image" />
+        <h3>Atomic Habits</h3>
+        <div class="reviewer">By Michael Chen</div>
+        <div class="rating">★★★★☆</div>
+        <p class="review-text">"Life-changing insights on building better habits. James Clear's approach is practical and easy to apply. Highly recommend!"</p>
+ 
+      </div>
+
+      <div class="review-card">
+        <img src="images/review.png" alt="Book cover" class="review-image" />
+        <h3>1984</h3>
+        <div class="reviewer">By Sarah Patel</div>
+        <div class="rating">★★★★★</div>
+        <p class="review-text">"A timeless classic that still resonates today. Orwell's vision of dystopia is chilling and thought-provoking."</p>
+   
+      </div>
+
+      <div class="review-card">
+        <img src="images/review.png" alt="Book cover" class="review-image" />
+        <h3>It Ends With Us</h3>
+        <div class="reviewer">By David Kim</div>
+        <div class="rating">★★★★☆</div>
+        <p class="review-text">"Emotional and raw. Colleen Hoover tackles tough topics with grace. This book will make you reflect on relationships."</p>
+     
+      </div>
+
+      <div class="review-card">
+        <img src="images/review.png" alt="Book cover" class="review-image" />
+        <h3>The Psychology of Money</h3>
+        <div class="reviewer">By Lisa Thompson</div>
+        <div class="rating">★★★★★</div>
+        <p class="review-text">"Morgan Housel explains money in a way that's accessible and wise. Essential reading for anyone interested in personal finance."</p>
+   
+      </div>
+    </div>
+    <!-- THE DOTS UNDER THE REVIEWS -->
+    <div class="pagination" id="pagination">
+      <span class="dot active" data-slide="0"></span>
+      <span class="dot" data-slide="1"></span>
+      <span class="dot" data-slide="2"></span>
+      <span class="dot" data-slide="3"></span>
+      <span class="dot" data-slide="4"></span>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-container">
+
+<!-- LOGO -->
+    <div class="footer-logo">
+      <img src="images/logoo.png" alt="BookRoom Logo">
+      <p>Your gateway to the world of books.</p>
+    </div>
+
+    <!-- LINKS -->
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="search.html">Search Books</a></li>
+        <li><a href="library.html">My Library</a></li>
+        <li><a href="auth.html">Sign Up</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 BookRoom. All rights reserved.</p>
+  </div>
+</footer>
+
+
+
+<!-- MAIN JS FILE -->
+<script src="script.js"></script>
+
+ <!-- EXPLORE OUR BOOKS SECTION / JS-->
+<script>
+
+  // this select the container that holds all book cards in the horizontal track
+  const track = document.querySelector(".books-track");
+
+  // convert the track's child elements into an array
+  // this allows us to loop through the existing books
+  const books = Array.from(track.children);
+
+  // clone each book element and append it to the end of the track
+  // this creates a seamless infinite scrolling effect
+  // where the books appear to loop continuously
+  books.forEach(book => {
+    const clone = book.cloneNode(true);
+    track.appendChild(clone);
+  });
+</script>
+
+
+</body>
+</html>

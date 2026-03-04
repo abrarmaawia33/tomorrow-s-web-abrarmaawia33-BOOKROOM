@@ -1,0 +1,77 @@
+@import url(styles.css);
+@import url(search.css);
+
+/* LIBRARY PAGE */
+
+/* REMOVE BUTTON */
+#removeAllBtn {
+    margin-left: 10px;
+    padding: 0.5rem 1rem;
+    background: var(--btn-bg);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+#removeAllBtn:hover {
+    background: var(--btn-hover);
+}
+/* HEADING */
+#myLibrarySection h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    font-family: "Bodoni Moda", serif;
+}
+/* SORT BUTTONS */
+.sort-buttons {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    justify-content: center;
+}
+.sort-buttons button {
+    padding: 0.5rem 1rem;
+    background: var(--btn-bg);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+.sort-buttons button:hover {
+    background: var(--btn-hover);
+}
+/* NAME OF THE BOOK */
+.book-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: var(--muted-text);
+    font-family: "Bodoni Moda", serif;
+    overflow: hidden;
+    max-width: 100%;
+}
+.book-card p {
+    font-size: 0.8rem;
+    margin-bottom: 1rem;
+    color: var(--muted-text);
+    overflow: hidden;
+    max-width: 100%;
+}
+/* REMOVE BUTTON */
+.remove-btn {
+    padding: 0.5rem 0.8rem;
+    background: var(--btn-bg);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    font-size: 0.9rem;
+}
+.remove-btn:hover {
+    background: var(--btn-hover);
+    transform: scale(1.05);
+}

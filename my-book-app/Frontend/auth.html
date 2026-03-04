@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BookRoom | Auth</title>
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+
+
+<div class="auth-container">
+  <div class="auth-book-bg"></div> 
+   <!--title  -->
+  <h2 id="formTitle">Login</h2>
+
+  <!-- sign up section -->
+   <!-- name, email, password -->
+  <form id="authForm">
+    <input type="text" id="name" placeholder="Full Name" style="display:none;"> 
+    <input type="email" id="email" placeholder="Email" required>
+    <input type="password" id="password" placeholder="Password" required>
+    <button type="submit" id="submitBtn">Login</button>
+  </form>
+
+  <!-- switches to sign up  -->
+  <p>
+    <span id="toggleText">Don't have an account?</span>
+    <span id="toggleLink" style="color:blue; cursor:pointer;">Signup</span>
+  </p>
+
+  <hr>
+
+  <!-- login with google button -->
+  <button id="googleBtn" onclick="window.location.href='/auth/google'">
+    Login with Google
+  </button>
+</div>
+
+<!-- AUTH JS FILE -->
+<script src="auth.js"></script>
+
+<!-- AUTH JS EXTRA -->
+<script>
+// Add loading state to button on submit
+const form = document.getElementById("authForm");
+const submitBtn = document.getElementById("submitBtn");
+form.addEventListener("submit", () => {
+  submitBtn.textContent = "Loading...";
+  submitBtn.disabled = true;
+});
+</script>
+
+</body>
+</html>
